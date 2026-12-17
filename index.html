@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Anushka Vartak</title>
+<meta name="claude:search" content="Personal portfolio website of Anushka Vartak, a final-year IT student. Shows four software projects with screenshots and a video, plus skills, education and contact links. Lilac and dark purple poster style with huge condensed headlines, a centred portrait and animated elements.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Anushka Vartak, final-year IT student. React frontends and machine learning apps: Plant Doctor, a rent management app and StartupPilot AI.">
+<meta property="og:title" content="Anushka Vartak: React frontends and machine learning apps">
+<meta property="og:description" content="Four projects, including a live plant disease app and a rent app for a client.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Sofia+Sans:wght@400;600&family=Sofia+Sans+Extra+Condensed:wght@800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--lilac:#d6c3fa;--ink:#21163a;--night:#120d1e;--paper:#f7f4fe;--berry:#a50f4c;--g:clamp(16px,1.6vw,28px);--line:rgb(33 22 58/.22)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--lilac);color:var(--ink);font:18px/1.5 "Sofia Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Sofia Sans Extra Condensed","Arial Narrow",Impact,sans-serif;font-weight:800;text-transform:uppercase;line-height:.9;margin:0;letter-spacing:-.005em}
+h3{font-size:clamp(30px,2.7vw,40px);line-height:.95}
+p,ul,figure{margin:0}
+p{max-width:58ch}
+img,video{display:block;width:100%}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.mono{font:500 13px/1.5 "Geist Mono",ui-monospace,monospace}
+.fit{font-size:14vw;line-height:.82;white-space:nowrap;padding-top:.04em}
+.fit>span{display:inline-block}
+.fit i{font-style:normal;display:inline-block;transition:color .6s,transform .6s cubic-bezier(.2,1.6,.4,1)}
+.fit .sp{width:.2em}
+.fit i:hover{color:var(--berry);transform:translateY(-.05em);transition:color 0s,transform .15s}
+.dark{background:var(--night);color:var(--paper);--line:rgb(247 244 254/.2)}
+.dark .fit i:hover{color:var(--lilac)}
+.paper{background:var(--paper)}
+.sec{padding:clamp(56px,8vw,128px) var(--g)}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border:1px solid currentColor;text-decoration:none;transition:background-size .35s cubic-bezier(.2,.8,.2,1),color .25s,border-color .25s,transform .35s cubic-bezier(.3,1.9,.5,1)}
+.btn:hover{transform:translateY(-3px)}.btn:active{transform:translateY(1px)}
+.btn,.row,.skills div{background-image:linear-gradient(var(--f,var(--ink)) 0 0);background-repeat:no-repeat;background-size:100% 0;background-position:0 100%}
+.btn:hover,.btn.on{color:var(--paper);border-color:var(--f,var(--ink));background-size:100% 100%}
+.btn.on:hover{--f:var(--berry)}
+.dark .btn{--f:var(--lilac)}
+.dark .btn:hover,.dark .btn.on{color:var(--ink)}
+.dark .btn.on:hover{--f:var(--paper)}
+
+nav{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding-inline:var(--g)}
+nav div{display:flex}
+nav a,nav span{display:flex;align-items:center;min-height:52px}
+nav a{padding-inline:clamp(10px,1.6vw,26px);border-left:1px solid var(--line);text-decoration:none}
+nav{padding-right:0}
+nav a{transition:background .25s,color .25s}
+nav a:hover{background:var(--ink);color:var(--paper)}
+
+.hero{position:relative;overflow:clip;display:grid;min-height:min(100svh,900px,66vw);grid-template-rows:auto auto 1fr}
+.hero .fit{padding-inline:var(--g);margin-top:clamp(18px,2vw,30px)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:var(--g);padding:clamp(22px,2.4vw,38px) var(--g) var(--g)}
+.side{display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.side .big{font-size:clamp(28px,2.6vw,40px);line-height:.96;display:grid;gap:8px}
+.side .big em{font-style:normal;color:var(--berry)}
+.right{align-items:flex-end;justify-content:flex-end}
+.stage{position:relative;width:min(33vw,47svh);min-width:250px;aspect-ratio:4/5;align-self:end;transition:transform .5s cubic-bezier(.2,.9,.3,1);will-change:transform}
+.shot{position:absolute;inset:0;overflow:hidden;background:#fdfdfd}
+.shot img{height:100%;object-fit:cover;object-position:50% 30%;transform:scale(1.04);transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.stage::after{content:"";position:absolute;inset:-7px;border:1px solid var(--berry);opacity:0;transform:scale(1.04);transition:.35s cubic-bezier(.3,1.5,.5,1)}
+.stage u{position:absolute;width:9px;height:9px;background:var(--lilac);border:1px solid var(--berry);z-index:1;scale:0;transition:scale .35s cubic-bezier(.3,1.9,.5,1) .08s}
+.stage u:nth-of-type(1){left:-11px;top:-11px}.stage u:nth-of-type(2){right:-11px;top:-11px}.stage u:nth-of-type(3){left:-11px;bottom:-11px}.stage u:nth-of-type(4){right:-11px;bottom:-11px}
+.stage:hover::after{opacity:1;transform:none}.stage:hover u{scale:1}.stage:hover img{transform:scale(1.1)}
+.ph{border:7px solid #0b0812;border-radius:30px;overflow:hidden;background:#0b0812;box-shadow:0 18px 40px rgb(0 0 0/.35)}
+.ph img{height:100%;object-fit:cover;object-position:top;border-radius:22px}
+
+.work .fit{margin-bottom:clamp(20px,2.6vw,44px)}
+.proj+.proj{margin-top:clamp(64px,8vw,130px)}
+.tile{position:relative;overflow:hidden}
+.name{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 24px;margin-bottom:18px}
+.name h3{font-size:clamp(44px,5.6vw,88px);line-height:.88}
+.plant{background:#1c6a3c;display:grid;grid-template-columns:repeat(3,minmax(0,250px));justify-content:center;gap:clamp(10px,4vw,64px);padding:clamp(24px,4vw,60px) var(--g) 0}
+.plant .ph{aspect-ratio:9/15;border-bottom:0;border-radius:30px 30px 0 0}
+.plant .ph:nth-child(odd){margin-top:40px;margin-bottom:-40px}
+.plant .ph{animation:bob 5s ease-in-out infinite}
+.plant .ph:nth-child(2){animation-delay:-1.7s}.plant .ph:nth-child(3){animation-delay:-3.3s}
+@keyframes bob{0%,100%{translate:0 10px}50%{translate:0 -10px}}
+.trio,.duo{overflow:hidden}
+.trio img,.duo img{transition:scale .9s cubic-bezier(.2,.8,.2,1)}
+.trio img:hover,.duo img:hover{scale:1.05;position:relative;z-index:1}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.trio img,.trio video{aspect-ratio:4/5;object-fit:cover;background:#fcfcfc}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:#0b0812}
+.duo img{height:100%;object-fit:cover;object-position:top;clip-path:inset(2px)}
+.info{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1.2fr) minmax(0,.9fr);gap:24px clamp(24px,4vw,72px);padding-top:26px}
+.info ul{padding:0;list-style:none}
+.info li{padding:9px 0;border-top:1px solid var(--line)}
+.info li:first-child{border-top:0;padding-top:0}
+.info>div{display:grid;gap:18px;align-content:start;justify-items:start}
+
+.test{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(32px,6vw,110px);align-items:end}
+.test h2{font-size:clamp(46px,6.4vw,104px);text-wrap:balance}
+.test .txt{display:grid;gap:18px}
+.bars{display:grid;gap:26px}
+.bar .big{font-size:clamp(84px,11.5vw,190px);line-height:.8}
+.bar .mono{display:block;margin:14px 0 8px}
+.track{height:12px;background:rgb(33 22 58/.14)}
+.track b{display:block;height:100%;background:var(--ink)}
+.bad .big{color:var(--berry)}.bad .track b{background:var(--berry)}
+
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line)}
+.skills div{padding:22px 20px 26px;display:grid;gap:34px;align-content:space-between}
+.skills div+div{border-left:1px solid var(--line)}
+.skills h3{line-height:1.02;text-wrap:balance}
+
+.skills div{--f:var(--lilac);transition:background-size .45s cubic-bezier(.2,.8,.2,1)}
+.skills div:hover{background-size:100% 100%}
+.skills h3{transition:transform .45s cubic-bezier(.3,1.6,.5,1)}.skills div:hover h3{transform:translateY(-5px)}
+.list{margin-top:clamp(24px,3vw,48px)}
+.row{display:grid;grid-template-columns:110px minmax(0,1.1fr) minmax(0,1fr);gap:8px clamp(20px,3vw,56px);align-items:baseline;border-top:1px solid var(--line);padding:22px 0;transition:background-size .4s cubic-bezier(.2,.8,.2,1),color .25s,padding .45s cubic-bezier(.2,.9,.3,1)}
+@media(hover:hover){.row:hover{background-size:100% 100%;color:var(--paper);padding-inline:22px}}
+.row:last-child{border-bottom:1px solid var(--line)}
+.ticker{overflow:hidden;background:var(--berry);color:var(--lilac);font-size:clamp(64px,8vw,124px);line-height:1;padding:.1em 0 .06em;white-space:nowrap}
+.ticker div{display:inline-flex;will-change:transform}
+.ticker span{padding-right:.28em}.ticker span::after{content:"/";padding-left:.28em;color:#fff}
+.x,.y{position:absolute;background:var(--berry);opacity:0;pointer-events:none;transition:opacity .3s}
+.x{left:0;right:0;top:0;height:1px}.y{top:0;bottom:0;left:0;width:1px}
+.hero:hover .x,.hero:hover .y{opacity:.4}
+@media(hover:none){.x,.y{display:none}}
+footer .btns{justify-content:center;margin-top:clamp(36px,5vw,72px)}
+footer{padding-bottom:clamp(56px,7vw,110px)!important}
+
+@media(max-width:760px){
+ body{font-size:17px}
+ .wrap i.sp{display:none}.wrap b{display:block}
+ nav>span{display:none}nav div{width:100%;justify-content:space-between}nav a:first-child{border:0;padding-left:0}
+ .hero{min-height:0}
+ .cols{grid-template-columns:minmax(0,1fr);row-gap:28px}
+ .stage{width:100%;aspect-ratio:1/1.08;align-self:auto}
+ .ticker{font-size:64px}
+ .side{padding-bottom:0}.right{align-items:flex-start}
+ .info,.test{grid-template-columns:minmax(0,1fr)}
+ .trio{grid-template-columns:1fr 1fr}.trio video{grid-column:1/-1;order:-1}
+ .duo{grid-template-columns:minmax(0,1fr)}
+ .plant{gap:10px}.plant .ph{border-width:4px;border-bottom:0;border-radius:18px 18px 0 0}.plant .ph img{border-radius:14px 14px 0 0}.plant .ph:nth-child(odd){margin-top:20px;margin-bottom:-20px}
+ .skills{grid-template-columns:1fr 1fr}.skills div:nth-child(3){border-left:0}.skills div:nth-child(n+3){border-top:1px solid var(--line)}
+ .row{grid-template-columns:minmax(0,1fr)}
+}
+.wrap b{font-weight:inherit}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <nav class="mono" aria-label="Main"><span>Pen, Maharashtra</span><div><a href="#work">Work</a><a href="#skills">Skills</a><a href="#more">About</a><a href="#contact">Contact</a></div></nav>
+  <h1 class="fit wrap" data-t="Anushka Vartak">Anushka Vartak</h1>
+  <div class="cols">
+    <div class="side">
+      <p>Final-year IT student. I build apps people can open and use, from training the model to the screen you tap.</p>
+      <div class="btns mono"><a class="btn on" href="https://anushkavartak12.github.io/PlantDisease/">Try my live app</a><a class="btn" href="https://github.com/anushkavartak12">GitHub</a><a class="btn" href="https://www.linkedin.com/in/anushka-vartak-643b50284">LinkedIn</a></div>
+    </div>
+    <div class="stage"><div class="shot"><img src="img/anushka.jpg" alt="Portrait of Anushka Vartak" width="900" height="1208"></div><u></u><u></u><u></u><u></u></div>
+    <div class="side right"><div class="big"><span><em>/</em> React frontends</span><span><em>/</em> Machine learning</span><span><em>/</em> 9.01 CGPA</span><span><em>/</em> Former ACE Club president</span></div></div>
+  </div>
+  <div class="x"></div><div class="y"></div>
+</header>
+<div class="ticker big" aria-hidden="true"><div></div></div>
+
+<main>
+<section class="sec dark work" id="work">
+  <h2 class="fit" data-t="Selected work">Selected work</h2>
+
+  <article class="proj">
+    <div class="name"><h3>Plant Doctor</h3><span class="mono">Live app, team of 2</span></div>
+    <div class="tile plant"><div class="ph"><img src="img/plant-home.jpg" alt="Plant Doctor home screen with options to check a leaf or play the farming game"></div><div class="ph"><img src="img/plant-scan.jpg" alt="Leaf scan result: tomato late blight with 86% confidence, symptoms and treatment"></div><div class="ph"><img src="img/plant-game.jpg" alt="Farming game showing a tomato plant with bacterial spot"></div></div>
+    <div class="info">
+      <div><p>Take a photo of a leaf and the app names the disease and explains the treatment in English or Marathi, on screen and out loud. It works without internet, because the AI runs on the phone.</p><p class="mono">Python, PyTorch, ONNX Runtime Web, React, TypeScript</p></div>
+      <ul><li>Covers 27 conditions across sugarcane, cotton, soybean, rice and tomato.</li><li>One model finds the crop, then a specialist model finds the disease.</li><li>A farming game shows how weather causes disease.</li></ul>
+      <div><p>Built in a team of two. I worked on field photo training, the two-step model and the new training data.</p><div class="btns mono"><a class="btn on" href="https://anushkavartak12.github.io/PlantDisease/">Open the app</a><a class="btn" href="https://github.com/anushkavartak12/PlantDisease">See the code</a></div></div>
+    </div>
+  </article>
+
+  <article class="proj" id="rent">
+    <div class="name"><h3>Rent app case study</h3><span class="mono">Client project, team of 2</span></div>
+    <div class="tile trio"><img src="img/rent-home.jpg" alt="Home screen with rent collected and rent still due" loading="lazy"><video controls playsinline preload="none" poster="img/rent-poster.jpg" aria-label="37-second video of the rent app"><source src="rent-launch.mp4" type="video/mp4"></video><img src="img/rent-outbox.jpg" alt="Outbox with eight reminders ready to send" loading="lazy"></div>
+    <div class="info">
+      <div><p>An industrial estate tracked rent for 86 units by hand, with one Excel sheet for each. We built one app that shows what has been paid, what is due and what to do next.</p></div>
+      <ul><li>Makes GST invoices for every unit, each with its own PDF.</li><li>Records a payment and updates the balance.</li><li>Prepares WhatsApp reminders for unpaid rent.</li><li>Exports the month to Excel for the accountant.</li></ul>
+      <div><p>Built with Aadidev Raizada. The client is not named and the app is private, so here is a video instead. The names and amounts in it are samples.</p></div>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div class="name"><h3>StartupPilot AI</h3><span class="mono">Final-year project, team of 4</span></div>
+    <div class="tile duo"><img src="img/startup-health.jpg" alt="StartupPilot dashboard with a health score of 62, marked at risk" loading="lazy"><img src="img/startup-risks.jpg" alt="Risk cards with severity, time frame and reasons, beside a list of insights" loading="lazy"></div>
+    <div class="info">
+      <div><p>Upload a startup’s data and get a health score, key numbers and a list of risks. Each risk shows the number behind it.</p></div>
+      <div><p>I developed the React frontend: login, file upload and the dashboard.</p></div>
+      <div><p class="mono">My part: React, Vite<br>Team backend: Spring Boot, FastAPI, MySQL</p></div>
+    </div>
+  </article>
+</section>
+
+<section class="sec paper test">
+  <div class="txt">
+    <h2>97% looked great, so I tested it harder</h2>
+    <p>Plant Doctor’s first score came from photos similar to the training ones. I then tried 119 leaf photos from the web that the model had never seen.</p>
+    <p>The cause was the data: too many lab photos on plain backgrounds. I rebuilt the training set to 27,401 photos, with more taken in real fields. Training on it isn’t finished, so the live app still uses the earlier model.</p>
+    <p><a href="https://github.com/anushkavartak12/PlantDisease/blob/main/docs/progress.md">Read the full results on GitHub</a></p>
+  </div>
+  <div class="bars">
+    <div class="bar"><div class="big">97%</div><span class="mono">Right on 3,874 similar photos</span><div class="track"><b style="width:97%"></b></div></div>
+    <div class="bar bad"><div class="big">54%</div><span class="mono">Right on 119 new web photos</span><div class="track"><b style="width:54%"></b></div></div>
+  </div>
+</section>
+
+<section class="sec paper" id="skills" style="padding-top:0">
+  <h2 class="mono" style="text-transform:none;letter-spacing:0;margin-bottom:14px">Skills</h2>
+  <div class="skills">
+    <div><h3>Python, C, C++, TypeScript, JavaScript, SQL</h3><span class="mono">Languages</span></div>
+    <div><h3>React, Vite, Flask, REST APIs, MySQL</h3><span class="mono">Web</span></div>
+    <div><h3>PyTorch, timm, ONNX Runtime</h3><span class="mono">Machine learning</span></div>
+    <div><h3>Git, GitHub, Colab, Claude Code</h3><span class="mono">Tools</span></div>
+  </div>
+</section>
+
+<section class="sec paper" id="more" style="padding-top:0">
+  <h2 class="fit" data-t="More about me">More about me</h2>
+  <div class="list">
+    <div class="row"><span class="mono">Leadership</span><h3>President, ACE Club</h3><p>I led this college student club in my third year.</p></div>
+    <div class="row"><span class="mono">Project</span><h3>Web scraper</h3><p>A Flask app that scrapes a page, exports the results and keeps a history with the reason for any failure. Python, Flask, MySQL, Tailwind CSS.</p></div>
+    <div class="row"><span class="mono">Campus</span><h3>Student Council media team</h3><p>I also took part in the Tech Aspiria 2025 project competition.</p></div>
+    <div class="row"><span class="mono">2023 to 2027</span><h3>B.E. Information Technology</h3><p>Pillai HOC College of Engineering and Technology. CGPA 9.01 up to semester 7.</p></div>
+    <div class="row"><span class="mono">April 2025</span><h3>Machine Learning A-Z</h3><p>43-hour Udemy course. <a href="https://ude.my/UC-891e9ecd-5d1b-4848-9a6a-d653e9d48682">See the certificate</a></p></div>
+  </div>
+</section>
+</main>
+
+<footer class="sec" id="contact">
+  <h2 class="fit" data-t="Let’s talk">Let’s talk</h2>
+  <div class="btns mono"><a class="btn on" href="mailto:anushkavartak62@gmail.com">anushkavartak62@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/anushka-vartak-643b50284">LinkedIn</a><a class="btn" href="https://github.com/anushkavartak12">GitHub</a></div>
+</footer>
+
+<script>
+{
+  const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,$$=q=>[...document.querySelectorAll(q)];
+  const spring='cubic-bezier(.2,1.35,.35,1)',glide='cubic-bezier(.16,.9,.25,1)';
+
+  // Headlines fill the full width.
+  const heads=$$('.fit');
+  for(const h of heads){
+    h.setAttribute('aria-label',h.dataset.t);
+    h.innerHTML='<span aria-hidden="true">'+h.dataset.t.split(' ').map(w=>'<b>'+[...w].map(c=>'<i>'+c+'</i>').join('')+'</b>').join('<i class="sp"></i>')+'</span>';
+  }
+  const fit=()=>{for(const h of heads){
+    const c=getComputedStyle(h),room=h.clientWidth-parseFloat(c.paddingLeft)-parseFloat(c.paddingRight);
+    h.style.fontSize='100px';
+    h.style.fontSize=100*room/h.firstChild.offsetWidth*.995+'px';
+  }};
+  fit();document.fonts.ready.then(fit);addEventListener('resize',fit);
+
+  // The moving strip of skills.
+  const strip=document.querySelector('.ticker div'),words=['React','Python','PyTorch','TypeScript','Flask','C++','SQL','ONNX Runtime'];
+  strip.innerHTML=[...words,...words].map(w=>'<span>'+w+'</span>').join('');
+
+  if(!calm){
+    // Everything is visible by default; each element plays its entrance once, when it first scrolls into view.
+    const play=(el,from,o)=>el.animate([from,{}],{duration:800,easing:glide,fill:'backwards',...o});
+    const enter={
+      '.fit':h=>h.querySelectorAll('i').forEach((l,n)=>play(l,{transform:'translateY(45%) rotate(7deg)'},{delay:n*38,easing:spring,duration:850})),
+      '.stage':e=>{play(e.querySelector('.shot'),{clipPath:'inset(30% 0 0 0)'},{duration:1100});play(e.querySelector('img'),{transform:'scale(1.35)'},{duration:1500})},
+      '.side>p,.side .btn,.side .big span':(e,n)=>play(e,{transform:'translateY(30px)'},{delay:120+n*80,easing:spring}),
+      '.name h3':e=>play(e,{transform:'translateX(-50px)',opacity:0}),
+      '.tile':e=>play(e,{clipPath:'inset(12% 8% 12% 8%)',transform:'translateY(60px)'},{duration:1100}),
+      '.info>*,.txt>*':(e,n)=>play(e,{transform:'translateY(34px)',opacity:0},{delay:n%4*90}),
+      '.skills div,.row':(e,n)=>play(e,{transform:'translateY(34px)',opacity:0},{delay:n%5*70}),
+      '.bar':e=>{
+        const num=e.querySelector('.big'),to=parseInt(num.textContent),t0=performance.now();
+        const tick=t=>{const k=Math.max(0,Math.min(1,(t-t0)/1500));num.textContent=Math.round(to*(1-(1-k)**4))+'%';if(k<1)requestAnimationFrame(tick)};tick(t0);
+        e.querySelector('.track b').animate([{width:'0%'},{}],{duration:1500,easing:glide});
+      },
+      'footer .btn':(e,n)=>play(e,{transform:'translateY(30px) scale(.9)',opacity:0},{delay:300+n*80,easing:spring})
+    };
+    const todo=new Map();
+    const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){io.unobserve(e.target);todo.get(e.target)()}});
+    for(const q in enter)$$(q).forEach((e,n)=>{todo.set(e,()=>enter[q](e,n));io.observe(e)});
+
+    // The strip always moves, and speeds up with scrolling.
+    let x=0,y0=scrollY,push=0,last=performance.now();
+    const loop=t=>{
+      const d=Math.min(50,t-last);last=t;
+      push+=((scrollY-y0)*.9-push)*.12;y0=scrollY;
+      x=(x-d*.07-Math.abs(push))%(strip.offsetWidth/2);
+      strip.style.transform=`translateX(${x}px)`;requestAnimationFrame(loop)};
+    requestAnimationFrame(loop);
+
+    // The portrait leans towards the pointer, and thin guide lines follow it.
+    const hero=document.querySelector('.hero'),stage=document.querySelector('.stage'),gx=document.querySelector('.x'),gy=document.querySelector('.y');
+    if(matchMedia('(hover:hover)').matches){
+      hero.addEventListener('pointermove',e=>{
+        const o=hero.getBoundingClientRect(),px=e.clientX-o.left,py=e.clientY-o.top;
+        gx.style.transform=`translateY(${py}px)`;gy.style.transform=`translateX(${px}px)`;
+        const a=px/o.width-.5,b=py/o.height-.5;
+        stage.style.transform=`perspective(900px) translate(${a*16}px,${b*12}px) rotateY(${a*9}deg) rotateX(${-b*7}deg)`});
+      hero.addEventListener('pointerleave',()=>stage.style.transform='');
+    }
+  }
+}
+</script>
+</body>
+</html>
